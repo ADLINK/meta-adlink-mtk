@@ -97,9 +97,11 @@ do_copy_defconfig () {
     done
   fi
 
+  if [ -n "${KERNEL_CONFIG_AARCH64}" ] && [ -f "${S}/arch/arm64/configs/${KERNEL_CONFIG_AARCH64}" ]; then
   sed -i 's/\-mtk/\${LINUX_VERSION_EXTENSION}/g' ${S}/arch/arm64/configs/${KERNEL_CONFIG_AARCH64}
   cp ${S}/arch/arm64/configs/${KERNEL_CONFIG_AARCH64} ${B}/.config
   cp ${S}/arch/arm64/configs/${KERNEL_CONFIG_AARCH64} ${B}/../defconfig
+  fi
 
 }
 
