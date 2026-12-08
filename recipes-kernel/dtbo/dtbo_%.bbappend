@@ -78,7 +78,6 @@ SRC_URI:remove:lec-mtk1200 = " \
 	file://panel-raspberrypi.dtsi \
         file://display-edp.dts \
         file://display-edp2lvds.dts \
-        file://display-hdmi.dts \
         file://display-dsiedp.dts \
         file://display-dsilvds.dts \
         file://display-dsidp.dts \
