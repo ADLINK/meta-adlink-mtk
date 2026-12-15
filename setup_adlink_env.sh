@@ -62,6 +62,6 @@ export TEMPLATECONF=${PWD}/src/meta-adlink-mtk/conf/templates/default
 source src/poky/oe-init-build-env $BUILD_DIR
 export BUILD_DIR=`pwd`
 export DISTRO=rity-demo
-export MACHINE=${MACHINE:-osm-MTK520-ufs}
+export MACHINE=${MACHINE:-osm-mtk520-ufs}
 export BB_ENV_PASSTHROUGH_ADDITIONS="$BB_ENV_PASSTHROUGH_ADDITIONS DL_DIR SSTATE_DIR"
 
