@@ -1,0 +1,25 @@
+From e0d0c240a0acd932bed2919e76d0d7c30162ee4b Mon Sep 17 00:00:00 2001
+From: aravindlal <aravindlal.mh@adlinktech.com>
+Date: Mon, 28 Dec 2026 14:59:38 +0530
+Subject: [PATCH] modify-i2sout0-share-i2sin0-clock
+
+---
+ sound/soc/mediatek/mt8189/mt8189-dai-i2s.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+
+diff --git a/sound/soc/mediatek/mt8189/mt8189-dai-i2s.c b/sound/soc/mediatek/mt8189/mt8189-dai-i2s.c
+index f604c5c3b432..dc38a540f2e3 100644
+--- a/sound/soc/mediatek/mt8189/mt8189-dai-i2s.c
++++ b/sound/soc/mediatek/mt8189/mt8189-dai-i2s.c
+@@ -1787,7 +1787,7 @@ static const struct mtk_afe_i2s_priv mt8189_i2s_priv[DAI_I2S_NUM] = {
+ 		.id = MT8189_DAI_I2S_OUT0,
+ 		.mclk_id = MT8189_I2SOUT0_MCK,
+ 		.share_property_name = "i2sout0-share",
+-		.share_i2s_id = -1,
++		.share_i2s_id = MT8189_DAI_I2S_IN0,
+ 	},
+ 	[DAI_I2SOUT1] = {
+ 		.id = MT8189_DAI_I2S_OUT1,
+-- 
+2.43.0
+
